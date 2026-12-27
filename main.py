@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    '"Holocene" by Bon Iver \u2014 looped all one winter at 6 a.m., '
-    "kettle clicking off, frost ferning the kitchen window, for the hush "
-    "before the drums arrive like someone finally knocking."
+    '"Holocene" by Bon Iver \u2014 my 6 a.m. winter song for feeling tiny '
+    "under a huge sky, kettle quiet, frost ferned glass, learning that "
+    "small is not the same as lost."
 )
 
 
